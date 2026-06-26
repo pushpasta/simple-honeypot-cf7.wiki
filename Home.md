@@ -1,5 +1,3 @@
-# Home
-
 ## Overview
 
 Simple Honeypot for Contact Form 7 provides lightweight spam protection without CAPTCHAs or third-party services. It combines multiple detection methods that work together while remaining invisible to legitimate visitors.
